@@ -1,0 +1,11 @@
+node_modules
+public
+dist
+.build
+.wrangler
+.secrets
+.dev.vars
+.test.toml
+.site-url
+program/target
+*.log
